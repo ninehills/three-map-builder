@@ -1,0 +1,15 @@
+{
+  "provider": "gflow",
+  "gflow": {
+    "binary": "gflow",
+    "model": "nano2",
+    "aspect": "1:1",
+    "extraArgs": []
+  },
+  "openai-compatible": {
+    "endpoint": "https://api.openai.com/v1/images/generations",
+    "apiKeyEnv": "MAP_IMAGE_API_KEY",
+    "model": "gpt-image-1",
+    "options": {"size": "1024x1024"}
+  }
+}

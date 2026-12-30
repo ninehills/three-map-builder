@@ -1,0 +1,4 @@
+interface:
+  display_name: "Three.js 三维地图建造器"
+  short_description: "用可编辑的地形、聚落和植被生成三维地图，渲染天气与四季变化"
+  default_prompt: "使用 $three-map-builder 根据参考图生成可交互的三维地图，检查主要地物并导出四季画面。"
