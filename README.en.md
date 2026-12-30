@@ -56,7 +56,7 @@ the map from details inferred to fill gaps.
 
 ## Assets and image generation
 
-The [source index](references/libraries.md) lists 31 resources in seven categories. Follow the original links as needed and check the terms for code, models, and textures separately. Keep attribution, source URLs, and usage terms in your project.
+The [source index](references/libraries.md) lists 32 resources in seven categories. Follow the original links as needed and check the terms for code, models, and textures separately. Keep attribution, source URLs, and usage terms in your project.
 
 To generate textures or reference images, copy [config/image.json](config/image.json) into your project and tell the agent to use that copy. Select a `provider` in the file.
 

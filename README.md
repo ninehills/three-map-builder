@@ -50,7 +50,7 @@ git clone https://github.com/ninehills/three-map-builder.git "$HOME/.agents/skil
 
 ## 素材与图像生成
 
-[来源索引](references/libraries.md)按七类用途整理了 31 项资源。按需访问原始发布页，分别核对代码、模型和贴图的许可。在项目中保存作者、来源及使用条件。
+[来源索引](references/libraries.md)按七类用途整理了 32 项资源。按需访问原始发布页，分别核对代码、模型和贴图的许可。在项目中保存作者、来源及使用条件。
 
 需要生成贴图或参考图时，将 [config/image.json](config/image.json) 复制到目标项目，告诉 Agent 使用该副本。按需设置 `provider`。
 

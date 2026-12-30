@@ -17,6 +17,7 @@
 - [Infinigen](https://github.com/princeton-vl/infinigen)　离线生成山地、森林、岩石、室内场景及环境光照。 [许可](https://github.com/princeton-vl/infinigen/blob/main/LICENSE)
 - [SAM 3D Objects](https://github.com/facebookresearch/sam-3d-objects/blob/main/doc/setup.md)　从单张照片重建带纹理的道具，复查遮挡面、尺度和支撑点。 [许可](https://github.com/facebookresearch/sam-3d-objects/blob/main/LICENSE)
 - [Blender MCP](https://github.com/ahujasid/mcp-for-blender)　通过 MCP 操作 Blender 场景、模型、灯光和相机。
+- [game-assets](https://github.com/Rare-Works/game-assets)　通过 MCP 从 Poly Haven、ambientCG、Quaternius、KayKit、Kenney、Sketchfab 等来源检索 CC0 与 CC-BY 模型、贴图、天空、图标和音效，逐文件核对许可并生成署名，可写入项目或 Blender、Unity、Godot、Unreal 场景。 [许可](https://github.com/Rare-Works/game-assets/blob/main/LICENSE)
 
 ## 水面与光照
 
