@@ -4,7 +4,7 @@
 
 `three-map-builder` 是一个面向编程 Agent 的 Skill。给 Agent 一张地图、一份高程数据或一段场景描述，它会按[技能指令](SKILL.md)在你的项目中搭建可交互的 Three.js 三维地图。你可以指定地形、聚落和植被，调整日照、天气与季节，或安排一段可暂停的镜头巡游。
 
-仓库只提供制作方法、来源链接和配置。场景代码、下载的素材与渲染结果保存在你的项目中。
+[地形与空间关系](references/workflow.md)提供[控制点配准模块](assets/registration.mjs)。[GIS 与高程](references/elevation.md)演示从底图坐标到[栅格取样](assets/elevation.mjs)和[地形网格](assets/terrain.mjs)的换算。[建模与光照](references/appearance.md)按画面现象给出处理方法，附 [PBR 材质](assets/surface.mjs)和[渲染检查](assets/render-probe.mjs)示例。[环境与水面](references/environment.md)配有可复用的[日照和天气模块](assets/environment.mjs)。场景代码、下载的素材与渲染结果保存在你的项目中。
 
 ## 安装
 
@@ -38,6 +38,8 @@ git clone https://github.com/ninehills/three-map-builder.git "$HOME/.agents/skil
 再制作近景。将图中可见的要素和推断补全的细节分开记录到 record.md。
 ```
 
+真实地点可以直接给出地名、范围和资料年代。例如“用 $three-map-builder 重建八里桥周边 8 公里，查找可用的高程数据，按历史图还原河道。标出修改过的地形，另选一处地标检查位置误差。”
+
 ## 调整地图
 
 | 任务 | 可以向 Agent 指定的要求 |
@@ -50,7 +52,7 @@ git clone https://github.com/ninehills/three-map-builder.git "$HOME/.agents/skil
 
 ## 素材与图像生成
 
-[来源索引](references/libraries.md)按七类用途整理了 37 项资源。按需访问原始发布页，分别核对代码、模型和贴图的许可。在项目中保存作者、来源及使用条件。
+[来源索引](references/libraries.md)按地形、建模、光照、特效和场景优化等用途整理资源与案例。按需访问原始发布页，分别核对代码、模型和贴图的许可。在项目中保存作者、来源及使用条件。
 
 需要生成贴图或参考图时，将 [config/image.json](config/image.json) 复制到目标项目，告诉 Agent 使用该副本。按需设置 `provider`。
 

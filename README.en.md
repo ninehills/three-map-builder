@@ -4,7 +4,7 @@
 
 `three-map-builder` is a skill for coding agents. Give your agent a map, elevation data, or a written description. It follows the [skill instructions](SKILL.md) to build an interactive Three.js landscape in your project. You can specify terrain, settlements, and vegetation, change the time of day, weather, and seasons, or plan a camera tour that you can pause.
 
-This repository contains instructions, source links, and configuration. Scene code, downloaded assets, and rendered output stay in your project. The skill instructions and reference guides are in Chinese.
+The [terrain guide](references/workflow.md) includes a [control point registration module](assets/registration.mjs). The [elevation guide](references/elevation.md) connects map coordinates to [raster sampling](assets/elevation.mjs) and a [terrain mesh](assets/terrain.mjs). The [rendering guide](references/appearance.md) links visual problems to possible fixes and includes a [PBR material](assets/surface.mjs) and a [render probe](assets/render-probe.mjs). The [weather and water guide](references/environment.md) includes a reusable [sun and weather module](assets/environment.mjs). Scene code, downloaded assets, and rendered output stay in your project. The skill instructions and reference guides are in Chinese.
 
 ## Installation
 
@@ -44,6 +44,8 @@ before adding close-up detail. In record.md, distinguish features visible on
 the map from details inferred to fill gaps.
 ```
 
+For a real location, specify the place, extent, and period. For example, “Use $three-map-builder to reconstruct the eight kilometres around Baliqiao. Find elevation data and follow the historical river course. Show where the terrain changed and check the position of a landmark you left out of the fit.”
+
 ## Refine the map
 
 | Task | What to ask the agent to do |
@@ -56,7 +58,7 @@ the map from details inferred to fill gaps.
 
 ## Assets and image generation
 
-The [source index](references/libraries.md) lists 37 resources in seven categories. Follow the original links as needed and check the terms for code, models, and textures separately. Keep attribution, source URLs, and usage terms in your project.
+The [source index](references/libraries.md) groups resources and case studies by task. Follow the original links as needed and check the terms for code, models, and textures separately. Keep attribution, source URLs, and usage terms in your project.
 
 To generate textures or reference images, copy [config/image.json](config/image.json) into your project and tell the agent to use that copy. Select a `provider` in the file.
 
