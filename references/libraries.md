@@ -11,7 +11,7 @@
 
 ## 环境与模型
 
-- [Quixel Megascans](https://www.fab.com/sellers/Quixel%20Megascans?is_free=1)　从 Fab 免费筛选页查找扫描岩石、地表和植被。逐项查看下载与授权条件。 [公告](https://quixel.com/news/update-megascans-are-going-free-again) · [许可](https://www.fab.com/eula)
+- [Quixel Megascans](https://www.fab.com/sellers/Quixel%20Megascans?is_free=1)　从 Fab 免费筛选页查找扫描岩石、地表和植被，植物库见 [Quixel Megaplants](https://www.fab.com/sellers/Quixel%20Megaplants)。逐项查看下载与授权条件。 [公告](https://quixel.com/news/update-megascans-are-going-free-again) · [许可](https://www.fab.com/eula)
 - [Poly Haven](https://polyhaven.com/)　按尺度查找 PBR 纹理、实景模型和 HDRI 环境光。 [许可](https://polyhaven.com/license)
 - [ProcThreeTree](https://github.com/SamG-Coder/ProcThreeTree)　用树干、分枝和树冠参数生成树种变体及多级细节。
 - [Infinigen](https://github.com/princeton-vl/infinigen)　离线生成山地、森林、岩石、室内场景及环境光照。 [许可](https://github.com/princeton-vl/infinigen/blob/main/LICENSE)
@@ -27,6 +27,8 @@
 - [GPU Pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)　在 Three.js 的 WebGL 场景中比较玻璃折射、间接光和摄影棚照明。
 - [three.quarks](https://github.com/Alchemist0823/three.quarks)　在 Three.js 场景中编排雨滴、雾气、火焰和火花等粒子。
 - [Postprocessing](https://github.com/pmndrs/postprocessing)　为 Three.js 画面组合泛光、色调映射等后期效果。
+- [Lumen](https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-global-illumination-and-reflections-in-unreal-engine)　Unreal Engine 内置的实时全局光照与反射，随昼夜光照变化更新。
+- [Niagara](https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-niagara-effects-for-unreal-engine)　Unreal Engine 内置的粒子特效系统，用于烟雾、火焰等效果。
 
 ## 角色与物理
 
@@ -34,6 +36,8 @@
 - [FreeMoCap](https://github.com/freemocap/freemocap)　使用摄像头采集动作，经标定和重定向后检查接触与脚底滑移。 [指南](https://docs.freemocap.org/reference/system-requirements/)
 - [Genesis](https://github.com/Genesis-Embodied-AI/genesis-world)　计算刚体、流体和布料运动，可将结果烘焙后交给渲染器。
 - [Rapier](https://github.com/dimforge/rapier)　使用 Rust 或 WebAssembly 处理碰撞、载具和破碎物运动。
+- [MetaHuman](https://www.metahuman.com/)　创建并动画化写实数字人，含骨架、头发与服装，可在任意引擎或渲染器中使用。 [文档](https://dev.epicgames.com/documentation/en-us/metahuman/metahuman-documentation) · [许可](https://www.metahuman.com/license)
+- [Chaos Cloth](https://dev.epicgames.com/documentation/en-us/unreal-engine/cloth-simulation-in-unreal-engine)　Unreal Engine 内置的布料模拟，用于披风与衣物运动。 [Chaos Cloth 面板](https://dev.epicgames.com/documentation/en-us/unreal-engine/panel-cloth-editor-overview)
 
 ## 交互与动画
 
@@ -41,6 +45,7 @@
 - [React Three Fiber](https://github.com/pmndrs/react-three-fiber)　使用 React 组件管理 Three.js 场景、相机、交互和界面。
 - [GSAP](https://github.com/greensock/GSAP)　为相机参数、图层和界面编排关键帧与缓动曲线。
 - [Lottie](https://github.com/airbnb/lottie-web)　在网页播放从 After Effects 导出的矢量动效，适合图标和界面提示。
+- [Game Animation Sample](https://www.fab.com/listings/880e319a-a59e-4ed2-b268-b32dac7fa016)　Epic 的 Unreal Engine 动画示例项目，含 500 多个适配 UE5 人形骨架的动捕动画，以及行走、奔跑、跳跃与攀爬的混合系统。 [文档](https://dev.epicgames.com/documentation/en-us/unreal-engine/game-animation-sample-project-in-unreal-engine)
 
 ## 影像与声音
 
