@@ -45,6 +45,7 @@
 ## 大范围场景与性能
 
 - [TokyoRT](https://github.com/threert/TokyoRT)　研究城市分块、层级细节和按运动方向预取。测量目标设备的内存、上传耗时和快速转向时的缺块。
+- [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood)　用 Blood 语言移植 Three.js r188 API，经 WebAssembly 与 WebGPU 在浏览器运行，也可编译为 Linux、Windows、macOS、Android 与 iOS 原生程序。 [示例](https://github.com/ThreeNativeHQ/threeblood/tree/main/examples) · [Blood](https://github.com/anomalyco/blood) · [许可](https://github.com/ThreeNativeHQ/threeblood/blob/main/LICENSE)
 - [SmartImposter-WebGPU](https://github.com/SamG-Coder/SmartImposter-WebGPU)　研究 WebGPU 远景替代几何，比较代理图与完整模型在轮廓和视差上的差别。
 - [meshoptimizer](https://github.com/zeux/meshoptimizer)　简化网格、重排索引和压缩几何，保留轮廓与纹理接缝。
 - [OpenUSD](https://openusd.org/release/toolset.html)　交换大型场景、实例、变换、镜头与单位信息。 [许可](https://github.com/PixarAnimationStudios/OpenUSD/blob/dev/LICENSE.txt)
