@@ -16,6 +16,7 @@
 ## 环境、地标与植被
 
 - [Poly Haven](https://polyhaven.com/)　按尺度查找 PBR 纹理、实景模型和 HDRI 环境光。 [许可](https://polyhaven.com/license)
+- [Physically Based](https://physicallybased.info/)　查询材质、光源和相机的物理测量值，按引擎与色彩空间换算基础色、IOR、F0、色温等参数，用于校验 PBR 设置。 [代码](https://github.com/AntonPalmqvist/physically-based-api) · [API](https://api.physicallybased.info/v2) · [许可](https://github.com/AntonPalmqvist/physically-based-api/blob/main/LICENSE)
 - [Quixel Megascans](https://www.fab.com/sellers/Quixel%20Megascans?is_free=1)　从 Fab 免费筛选页查找扫描岩石、地表和植被，植物库见 [Quixel Megaplants](https://www.fab.com/sellers/Quixel%20Megaplants)。逐项查看下载与授权条件。 [公告](https://quixel.com/news/update-megascans-are-going-free-again) · [许可](https://www.fab.com/eula)
 - [game-assets](https://github.com/Rare-Works/game-assets)　跨库检索 CC0 与 CC-BY 模型、贴图、天空、图标和音效，逐文件核对许可并生成署名。 [许可](https://github.com/Rare-Works/game-assets/blob/main/LICENSE)
 - [3D Resources](https://github.com/devanshutak25/3d-resources) · [Magic Tools](https://github.com/ellisonleao/magictools) · [Awesome Gamedev](https://github.com/Calinou/awesome-gamedev)　按扫描、纹理、天空等关键词查目录，回到文件发布页核对许可。
